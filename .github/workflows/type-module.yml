@@ -30,6 +30,9 @@ jobs:
       - name: Install workspace deps
         run: pnpm install
 
+      - name: Build
+        run: pnpm run build
+
       - name: Validate
         run: pnpm run --filter=${{env.PACKAGE_NAME}} validate
 
