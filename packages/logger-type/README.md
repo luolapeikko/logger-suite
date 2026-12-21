@@ -7,9 +7,9 @@ Generic logger interface definition for TypeScript (works with console, winston,
 ## Example
 
 ```typescript
-import type { ILoggerLike } from '@luolapeikko/logger-like';
+import type {ILoggerLike} from '@luolapeikko/logger-like';
 function demo(logger: ILoggerLike) {
-	logger.info("hello");
+	logger.info('hello');
 }
 demo(console);
 ```

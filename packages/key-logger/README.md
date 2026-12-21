@@ -8,13 +8,13 @@ KeyLogger is a logger that has standard log level methods (trace, debug, info, w
 
 ```typescript
 const defaultLogMap = {
-	test: "info",
-	input: "debug",
+	test: 'info',
+	input: 'debug',
 } as const;
 const logger = new KeyLogger(defaultLogMap, console);
-logger.key("test", "goes to info");
-logger.key("input", "goes to debug");
-logger.info("this is an info message");
+logger.key('test', 'goes to info');
+logger.key('input', 'goes to debug');
+logger.info('this is an info message');
 ```
 
 See more in [documentation](https://luolapeikko.github.io/logger-suite/)

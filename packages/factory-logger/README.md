@@ -9,11 +9,11 @@ Logger factory implementation for TypeScript. It allows you to create a logger w
 ```typescript
 const logger = createLogger(console)
 	.withKeys({
-		constructor: "info",
-		method: "debug",
-		auth_error: "warn",
+		constructor: 'info',
+		method: 'debug',
+		auth_error: 'warn',
 	})
-	.withPrefix("MyApp:")
+	.withPrefix('MyApp:')
 	.toLogger();
 ```
 

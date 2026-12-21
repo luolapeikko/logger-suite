@@ -1,4 +1,4 @@
-import type { UserConfig } from 'vite';
+import type {UserConfig} from 'vite';
 import {defineConfig} from 'vitest/config';
 
 export default defineConfig({
@@ -12,5 +12,5 @@ export default defineConfig({
 			reporter: ['text', 'lcov'],
 		},
 	},
-	resolve: { tsconfigPaths: true },
-}) satisfies UserConfig as UserConfig ;
+	resolve: {tsconfigPaths: true},
+}) satisfies UserConfig as UserConfig;

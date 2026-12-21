@@ -7,9 +7,9 @@ Logger that wraps another logger and filters log messages based on a minimum log
 ## Example
 
 ```typescript
-const logger = new LevelLogger(console, "info");
-logger.debug("hello"); // will not be logged
-logger.level = "warn"; // set minimum log level to warn
+const logger = new LevelLogger(console, 'info');
+logger.debug('hello'); // will not be logged
+logger.level = 'warn'; // set minimum log level to warn
 logger.level; // returns 'warn'
 ```
 

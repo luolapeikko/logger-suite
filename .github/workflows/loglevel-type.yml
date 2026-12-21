@@ -3,19 +3,19 @@ on:
   push:
     branches: [main]
     paths:
-      - "packages/loglevel-type/**"
-      - ".github/workflows/loglevel-type.yml"
-      - "package.json"
-      - "pnpm-lock.yaml"
-      - ".github/workflows/type-module.yml"
+      - 'packages/loglevel-type/**'
+      - '.github/workflows/loglevel-type.yml'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/type-module.yml'
   pull_request:
     branches: [main]
     paths:
-      - "packages/loglevel-type/**"
-      - ".github/workflows/loglevel-type.yml"
-      - "package.json"
-      - "pnpm-lock.yaml"
-      - ".github/workflows/type-module.yml"
+      - 'packages/loglevel-type/**'
+      - '.github/workflows/loglevel-type.yml'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/type-module.yml'
 
 permissions:
   id-token: write # Required for OIDC

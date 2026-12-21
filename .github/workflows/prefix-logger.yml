@@ -3,19 +3,19 @@ on:
   push:
     branches: [main]
     paths:
-      - "packages/prefix-logger/**"
-      - ".github/workflows/prefix-logger.yml"
-      - "package.json"
-      - "pnpm-lock.yaml"
-      - ".github/workflows/module.yml"
+      - 'packages/prefix-logger/**'
+      - '.github/workflows/prefix-logger.yml'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/module.yml'
   pull_request:
     branches: [main]
     paths:
-      - "packages/prefix-logger/**"
-      - ".github/workflows/prefix-logger.yml"
-      - "package.json"
-      - "pnpm-lock.yaml"
-      - ".github/workflows/module.yml"
+      - 'packages/prefix-logger/**'
+      - '.github/workflows/prefix-logger.yml'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/module.yml'
 
 permissions:
   id-token: write # Required for OIDC

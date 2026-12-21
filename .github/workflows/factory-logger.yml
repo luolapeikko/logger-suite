@@ -3,19 +3,19 @@ on:
   push:
     branches: [main]
     paths:
-      - "packages/factory-logger/**"
-      - ".github/workflows/factory-logger.yml"
-      - "package.json"
-      - "pnpm-lock.yaml"
-      - ".github/workflows/module.yml"
+      - 'packages/factory-logger/**'
+      - '.github/workflows/factory-logger.yml'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/module.yml'
   pull_request:
     branches: [main]
     paths:
-      - "packages/factory-logger/**"
-      - ".github/workflows/factory-logger.yml"
-      - "package.json"
-      - "pnpm-lock.yaml"
-      - ".github/workflows/module.yml"
+      - 'packages/factory-logger/**'
+      - '.github/workflows/factory-logger.yml'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/module.yml'
 
 permissions:
   id-token: write # Required for OIDC
@@ -27,4 +27,3 @@ jobs:
     secrets: inherit
     with:
       package-path: packages/factory-logger
-      
